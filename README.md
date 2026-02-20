@@ -1,96 +1,128 @@
-🧮 Scientific Calculator (Python)
+# 🧮 Scientific Calculator (Python)
 
-A command-line scientific calculator built with Python.
+A command-line scientific calculator built with Python.  
 This project includes basic arithmetic operations, geometry calculations, trigonometric functions, logarithms, factorial, and a calculation history system.
 
-🚀 Features
-🔹 Basic Operations
+---
 
-Addition
-Subtraction
-Multiplication
-Division
-Exponentiation
-Modulo
-Square Root
+## 🚀 Features
 
-🔹 Geometry Calculations
+### 🔹 Basic Operations
+- Addition  
+- Subtraction  
+- Multiplication  
+- Division  
+- Exponentiation  
+- Modulo  
+- Square Root  
 
-Perimeter Calculators
-Square
-Rectangle
-Circle
-Regular Polygon
-Ellipse
+### 🔹 Geometry Calculations
 
-Area Calculators
-Square
-Rectangle
-Circle
-Triangle
-Ellise
+#### Perimeter Calculators
+- Square  
+- Rectangle  
+- Circle  
+- Regular Polygon  
+- Ellipse  
 
-🔹 Scientific Functions
+#### Area Calculators
+- Square  
+- Rectangle  
+- Circle  
+- Triangle  
+- Ellipse  
 
-sin(x)
-cos(x)
-tan(x)
-log10(x)
-ln(x)
-Logarithm with custom base
-Factorial
+### 🔹 Scientific Functions
+- `sin(x)`  
+- `cos(x)`  
+- `tan(x)`  
+- `log10(x)`  
+- `ln(x)`  
+- Logarithm with custom base  
+- Factorial  
 
-🔹 Extra Features
+### 🔹 Extra Features
+- Calculation history system  
+- Menu-driven navigation  
+- Modular structure (separate files for logic and main program)  
 
-Calculation History System
-Menu-driven navigation
-Modular structure (separate files for logic and main program)
+---
 
-🏗 Project Structure
+## 🏗 Project Structure
+
+```
 scientific-calculator/
 │
 ├── calculator.py   # All calculation functions
 ├── main.py         # Menu system and program flow
 ├── README.md
 └── .gitignore
+```
 
-▶️ How to Run
+---
+
+## ▶️ How to Run
 
 Make sure Python 3.x is installed.
+
 Clone the repository:
+
+```bash
 git clone https://github.com/berkarpali/scientific-calculator.git
+```
+
 Navigate to the project folder:
+
+```bash
 cd scientific-calculator
+```
+
 Run the program:
+
+```bash
 python main.py
+```
 
-🧠 Concepts Used
+---
 
-Functions
-While loops
-Conditional statements
-Lists (for history tracking)
-Python math module
-Modular programming
-Import system
+## 🧠 Concepts Used
 
-📌 Example Menu
+- Functions  
+- While loops  
+- Conditional statements  
+- Lists (for history tracking)  
+- Python `math` module  
+- Modular programming  
+- Import system  
+
+---
+
+## 📌 Example Menu
+
+```
 --- WELCOME TO THE CALCULATOR ---
-1- addition
-2- subtraction
-3- multiplication
+
+1 - Addition
+2 - Subtraction
+3 - Multiplication
 ...
-10- Scientific Calculator
-11- Show history
-12- Exit the calculator
-📈 Future Improvements
+10 - Scientific Calculator
+11 - Show History
+12 - Exit
+```
 
-Advanced error handling with try/except
-Memory system (M+, MR, MC)
-GUI version (Tkinter)
-OOP refactoring
-Saving history to a file
+---
 
-👨‍💻 Author
+## 📈 Future Improvements
+
+- Advanced error handling with `try/except`  
+- Memory system (M+, MR, MC)  
+- GUI version (Tkinter)  
+- OOP refactoring  
+- Saving history to a file  
+
+---
+
+## 👨‍💻 Author
 
 Developed as a Python practice project to improve understanding of modular programming and mathematical computations.
